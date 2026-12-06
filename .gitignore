@@ -1,0 +1,27 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Hugging Face local model cache (DO NOT SUBMIT OR COMMIT)
+.cache/
+huggingface_cache/
+models_cache/
+*.safetensors
+*.bin
+*.pt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
